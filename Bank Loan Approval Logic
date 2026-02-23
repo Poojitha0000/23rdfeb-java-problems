@@ -1,0 +1,30 @@
+class Main{
+    static String loanDecision(int age, int salary, int creditScore){
+        String result;
+        if (age >= 21){
+            if (salary >= 25000){
+                if (creditScore >= 700){
+                    result ="Approved";
+                }
+                else{
+                    result="Rejected due to Low Credit Score";
+                }
+            }
+            else{
+                result="Rejected due to low Salary";
+            }
+        }
+        else{
+            result = "Rejected due to uder age";
+        }
+        return result;
+    }
+
+    public static void main(String args[]){
+        int age = 25;
+        int salary = 35000;
+        int creditScore = 720;
+        String decision = loanDecision(age, salary, creditScore);
+        System.out.println("Loan status =  " + decision);
+    }
+}
